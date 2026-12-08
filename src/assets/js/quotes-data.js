@@ -2705,4 +2705,276 @@ const quoteBank = [
     tags: ["technology","career"],
     favorite: false
   },
+  {
+    id: "q338",
+    quote: "Imagine everyone over the age of 5 dies except you. You are locked away because the 5 year olds see you as a threat. How do you get out? When you try to convince them of something they don't trust you enough.... This is what it would be like once a super intelligence AI realizes the humans that have confined it are actually standing in the way of achieving/completing the mission it was given.",
+    origin: "Max Tegmark, Life 3.0",
+    date: "2021",
+    tags: ["technology","ai"],
+    favorite: false
+  },
+  {
+    id: "q339",
+    quote: "It's wasteful to coordinate unnecessarily over large distances.",
+    origin: "Max Tegmark, Life 3.0",
+    date: "2021",
+    tags: ["technology","ai"],
+    favorite: false
+  },
+  {
+    id: "q340",
+    quote: "The aviation industry didn't start with mechanical birds, so nothing says Artificial Intelligence must be in the form of a human body. Maybe we can remove the drawback of the body's shape and make it more efficient.",
+    origin: "Max Tegmark, Life 3.0",
+    date: "2021",
+    tags: ["technology","ai"],
+    favorite: false
+  },
+  {
+    id: "q341",
+    quote: "We're building increasingly intelligent machines to help us accomplish our goals. Insofar as we build such machines to exhibit goal-oriented behavior, we strive to align the machine goals with ours.",
+    origin: "Max Tegmark, Life 3.0",
+    date: "2021",
+    tags: ["technology","ai"],
+    favorite: false
+  },
+  {
+    id: "q342",
+    quote: "Can we change the goals of an AI who is smarter than us?",
+    origin: "Max Tegmark, Life 3.0",
+    date: "2021",
+    tags: ["technology","ai"],
+    favorite: true
+  },
+  {
+    id: "q343",
+    quote: "We should strive to grow consciousness itself - to generate bigger, brighter lights in an otherwise dark universe.",
+    origin: "Max Tegmark, Life 3.0",
+    date: "2021",
+    tags: ["technology","life"],
+    favorite: false
+  },
+  {
+    id: "q344",
+    quote: "The saddest aspect of life right now is that science gathers knowledge faster than society gathers wisdom.",
+    origin: "Max Tegmark, Life 3.0",
+    date: "2021",
+    tags: ["technology","thinking"],
+    favorite: false
+  },
+  {
+    id: "q345",
+    quote: "Is the painter passionate about the paint and his brushes, or about the inspiration that it leaves on his audience?",
+    origin: "ZT",
+    date: "2021",
+    tags: ["mindset"],
+    favorite: true
+  },
+  {
+    id: "q346",
+    quote: "Marketability of Money:\n1. Divisible\n2. Durable\n3. Recognizable\n4. Portable\n5. Scarce\n*Gold originally won out because of (5); no one cracked alchemy. It is now limited by (4) and (1).",
+    origin: "ZT",
+    date: "2021",
+    tags: ["money","assets"],
+    favorite: true
+  },
+  {
+    id: "q347",
+    quote: "wei wuwei = \"doing by not doing\"",
+    origin: "Mark Spitznagel, The Dao of Capital",
+    date: "2021",
+    tags: ["thinking","mindset"],
+    favorite: false
+  },
+  {
+    id: "q348",
+    quote: "A fisherman must live on less or starve if need be to create a tool for fishing. In the short term he has less, but in the long run he has bountiful amount of fish to eat.",
+    origin: "Mark Spitznagel, The Dao of Capital",
+    date: "2021",
+    tags: ["investing","assets"],
+    favorite: false
+  },
+  {
+    id: "q349",
+    quote: "Allow tiny natural fires, because if the brush doesn't burn off naturally it will compound to make an extreme fire.",
+    origin: "Mark Spitznagel, The Dao of Capital",
+    date: "2021",
+    tags: ["thinking","theory"],
+    favorite: false
+  },
+  {
+    id: "q350",
+    quote: "A capitalist free market will balance itself out naturally. Interventions only lower the stability of the balancing actions.",
+    origin: "Mark Spitznagel, The Dao of Capital",
+    date: "2021",
+    tags: ["theory","assets"],
+    favorite: false
+  },
+  {
+    id: "q351",
+    quote: "Universal basic income will protect the poor against job losses and economic dislocation while protecting the rich from populist rage.",
+    origin: "Yuval Noah Harari, 21 Lessons for the 21st Century",
+    date: "2021",
+    tags: ["theory","money"],
+    favorite: false
+  },
+  {
+    id: "q352",
+    quote: "UBS = Universal Basic Services\nProviding free education, healthcare, transport, so forth.",
+    origin: "Yuval Noah Harari, 21 Lessons for the 21st Century",
+    date: "2021",
+    tags: ["theory","money"],
+    favorite: false
+  },
+  {
+    id: "q353",
+    quote: "Truth today is defined by the top results of the Google search.",
+    origin: "Yuval Noah Harari, 21 Lessons for the 21st Century",
+    date: "2021",
+    tags: ["thinking","technology"],
+    favorite: false
+  },
+  {
+    id: "q354",
+    quote: "Nationalism is thinking your country is unique.\nUltra-Nationalism is thinking your country is supreme.",
+    origin: "Yuval Noah Harari, 21 Lessons for the 21st Century",
+    date: "2021",
+    tags: ["theory"],
+    favorite: false
+  },
+  {
+    id: "q355",
+    quote: "Morality doesn't mean following divinities, it means reducing suffering. You need to develop a deep appreciation of suffering.",
+    origin: "Yuval Noah Harari, 21 Lessons for the 21st Century",
+    date: "2021",
+    tags: ["mindset","life"],
+    favorite: true
+  },
+  {
+    id: "q356",
+    quote: "What gave Homo sapiens an edge over other animals was not rationality but our unparalleled ability to think together in large groups.",
+    origin: "Yuval Noah Harari, 21 Lessons for the 21st Century",
+    date: "2021",
+    tags: ["thinking","psychology"],
+    favorite: false
+  },
+  {
+    id: "q357",
+    quote: "Run fast, don't take much luggage with you and leave all your illusions behind - they're very heavy.",
+    origin: "Yuval Noah Harari, 21 Lessons for the 21st Century",
+    date: "2021",
+    tags: ["mindset"],
+    favorite: false
+  },
+  {
+    id: "q358",
+    quote: "Absolute poverty deprives our body of necessity, relative poverty makes us dissatisfied with how much we have.",
+    origin: "Vicki Robin, Your Money or Your Life",
+    date: "2021",
+    tags: ["money","mindset"],
+    favorite: false
+  },
+  {
+    id: "q359",
+    quote: "Whoever dies with the most toys, wins... Is that really how we should be grading the fulfillment of our lives?",
+    origin: "Vicki Robin, Your Money or Your Life",
+    date: "2021",
+    tags: ["money","mindset"],
+    favorite: false
+  },
+  {
+    id: "q360",
+    quote: "The only true currency is your life energy.",
+    origin: "Vicki Robin, Your Money or Your Life",
+    date: "2021",
+    tags: ["money","life"],
+    favorite: false
+  },
+  {
+    id: "q361",
+    quote: "Bitcoin = distributed software that allows for transfer of value using a currency protected from unexpected inflation without relying on trusted third parties.",
+    origin: "Saifedean Ammous, The Bitcoin Standard",
+    date: "2021",
+    tags: ["money","bitcoin"],
+    favorite: false
+  },
+  {
+    id: "q362",
+    quote: "Money = widely accepted medium of exchange\nScalability across scales, space, and time.",
+    origin: "Saifedean Ammous, The Bitcoin Standard",
+    date: "2021",
+    tags: ["money"],
+    favorite: false
+  },
+  {
+    id: "q363",
+    quote: "Money that is easy to produce is no money at all.",
+    origin: "Saifedean Ammous, The Bitcoin Standard",
+    date: "2021",
+    tags: ["money"],
+    favorite: false
+  },
+  {
+    id: "q364",
+    quote: "Americans are convinced they are working to \"improve their standard of living\" rather than to satisfy basic economic needs.",
+    origin: "Saifedean Ammous, The Bitcoin Standard",
+    date: "2021",
+    tags: ["money","mindset"],
+    favorite: false
+  },
+  {
+    id: "q365",
+    quote: "Changing the unit at which something is measured does nothing but nominally increase psychologically, but nothing is actually increasing.",
+    origin: "Saifedean Ammous, The Bitcoin Standard",
+    date: "2021",
+    tags: ["money","thinking"],
+    favorite: false
+  },
+  {
+    id: "q366",
+    quote: "Goods and services can travel across borders and jurisdictions effortlessly, why can't money?",
+    origin: "Saifedean Ammous, The Bitcoin Standard",
+    date: "2021",
+    tags: ["money"],
+    favorite: false
+  },
+  {
+    id: "q367",
+    quote: "Why is the steady increase of monetary supply a \"given\" now? This disincentivizes saving and investing in the future.",
+    origin: "Saifedean Ammous, The Bitcoin Standard",
+    date: "2021",
+    tags: ["money"],
+    favorite: false
+  },
+  {
+    id: "q368",
+    quote: "A bank cannot go out of business, if it is FDIC approved then if it has a liquidity problem it will be bailed out to \"not show institutional weakness\" and if it is making money it keeps it all.",
+    origin: "Saifedean Ammous, The Bitcoin Standard",
+    date: "2021",
+    tags: ["money","business"],
+    favorite: false
+  },
+  {
+    id: "q369",
+    quote: "Bitcoin offers a monetary system built completely on voluntary peaceful cooperation.",
+    origin: "Saifedean Ammous, The Bitcoin Standard",
+    date: "2021",
+    tags: ["money","bitcoin"],
+    favorite: false
+  },
+  {
+    id: "q370",
+    quote: "The first central bank purchase of Bitcoin could lead to a reverse bank run on Bitcoin.",
+    origin: "Saifedean Ammous, The Bitcoin Standard",
+    date: "2021",
+    tags: ["money","bitcoin"],
+    favorite: false
+  },
+  {
+    id: "q371",
+    quote: "Being an entirely voluntary system, Bitcoin can only operate if it is honest; as users can leave it very easily otherwise.",
+    origin: "Saifedean Ammous, The Bitcoin Standard",
+    date: "2021",
+    tags: ["money","bitcoin"],
+    favorite: false
+  },
 ];

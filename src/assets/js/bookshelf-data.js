@@ -51,6 +51,10 @@ const bookshelf = {
     { shelf: "mind", title: "Fooled by Randomness", author: "Nassim Nicholas Taleb", origin: "Nassim Nicholas Taleb, Fooled by Randomness" },
     { shelf: "money", title: "The Little Book That Beats the Market", author: "Joel Greenblatt", origin: "Joel Greenblatt, The Little Book That Beats the Market" },
     { shelf: "money", title: "Tax-Free Wealth", author: "Tom Wheelwright", origin: "Tom Wheelwright, Tax-Free Wealth" },
-    { shelf: "mind", title: "Life 3.0", author: "Max Tegmark", origin: "Max Tegmark, Life 3.0" }
+    { shelf: "mind", title: "Life 3.0", author: "Max Tegmark", origin: "Max Tegmark, Life 3.0" },
+    { shelf: "money", title: "The Dao of Capital", author: "Mark Spitznagel", origin: "Mark Spitznagel, The Dao of Capital" },
+    { shelf: "mind", title: "21 Lessons for the 21st Century", author: "Yuval Noah Harari", origin: "Yuval Noah Harari, 21 Lessons for the 21st Century" },
+    { shelf: "money", title: "Your Money or Your Life", author: "Vicki Robin", origin: "Vicki Robin, Your Money or Your Life" },
+    { shelf: "money", title: "The Bitcoin Standard", author: "Saifedean Ammous", origin: "Saifedean Ammous, The Bitcoin Standard" }
   ]
 };
