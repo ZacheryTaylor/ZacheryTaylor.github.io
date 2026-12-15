@@ -3163,7 +3163,7 @@ const quoteBank = [
   },
   {
     id: "q395",
-    quote: "In genomic medicine RNA is converted into DNA. DNA is then inserted into the genome of the infected cell, where it proceeds to make copies of itself. The predominant human cell type that is infected, called a T cell, is a major part of the immune system.",
+    quote: "When HIV infects a cell, its RNA is converted into DNA. That DNA is then inserted into the genome of the infected cell, where it proceeds to make copies of itself. The predominant human cell type that is infected, called a T cell, is a major part of the immune system.",
     origin: "Francis S. Collins, The Language of Life",
     date: "2026",
     tags: ["genetics","health"],
