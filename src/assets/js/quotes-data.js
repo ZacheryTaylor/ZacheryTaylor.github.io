@@ -2977,4 +2977,220 @@ const quoteBank = [
     tags: ["money","bitcoin"],
     favorite: false
   },
+  {
+    id: "q372",
+    quote: "Knowing your family history can save your life.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["genetics","health"],
+    favorite: false
+  },
+  {
+    id: "q373",
+    quote: "Health professionals don't always know the answers.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["health"],
+    favorite: false
+  },
+  {
+    id: "q374",
+    quote: "DNA testing in the proper circumstances provides much-needed answers, providing powerful predictions of risk for other family members.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["genetics","health"],
+    favorite: false
+  },
+  {
+    id: "q375",
+    quote: "The progress of gene therapy over the course of the last 25 years (1985-2010) has been frustratingly slow.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["genetics","technology"],
+    favorite: false
+  },
+  {
+    id: "q376",
+    quote: "There is no question newborn screening provides a remarkable advance in the early identification of treatable genetic conditions.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["genetics","health"],
+    favorite: false
+  },
+  {
+    id: "q377",
+    quote: "Roughly 60 to 70 percent of one's adult body weight is determined by genes.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["genetics","health"],
+    favorite: false
+  },
+  {
+    id: "q378",
+    quote: "DNA testing will never be a match for commitment to parenting.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["genetics","parenting"],
+    favorite: false
+  },
+  {
+    id: "q379",
+    quote: "Inheritance follows rather predictable statistical rules, DNA tests can be fairly definitive, and outcomes are reasonably predictable.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["genetics"],
+    favorite: false
+  },
+  {
+    id: "q380",
+    quote: "Diabetes, common cancers, heart disease, stroke, and mental illness do not follow simple inheritance patterns, but they are still heavily influenced by genetics.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["genetics","health"],
+    favorite: false
+  },
+  {
+    id: "q381",
+    quote: "Genes load the gun, and environment pulls the trigger.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["genetics","health"],
+    favorite: true
+  },
+  {
+    id: "q382",
+    quote: "Three major factors people generally use to assess whether or not they want genetic information:\n1. How big is the risk?\n2. What is the burden of the disease?\n3. What can I do about it?\n\nDesire to Know = Risk x Burden x Intervention",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["genetics","thinking"],
+    favorite: false
+  },
+  {
+    id: "q383",
+    quote: "The risk of death at any particular age among people with diabetes is about twice that of people without diabetes.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["health"],
+    favorite: false
+  },
+  {
+    id: "q384",
+    quote: "The American Society of Human Genetics holds an annual meeting.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["genetics"],
+    favorite: false
+  },
+  {
+    id: "q385",
+    quote: "The BRCA1 risk can be passed down through males... daughters then face about an 80 percent chance of breast cancer and a 50 percent chance of ovarian cancer.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["genetics","health"],
+    favorite: false
+  },
+  {
+    id: "q386",
+    quote: "Our genomes contain particular genes that play an important role in cell growth. But if they mutate in unfortunate ways, these same well-mannered genes can turn bad, leading to unrestrained cell growth and cancer.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["genetics","health"],
+    favorite: false
+  },
+  {
+    id: "q387",
+    quote: "Myriad Genetics received a patent on the BRCA1 and BRCA2 diagnostic testing.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["genetics","business"],
+    favorite: false
+  },
+  {
+    id: "q388",
+    quote: "Smoking directly alters the DNA in the mouth, esophagus, and lungs, and it also raises the risk of cancer in the pancreas, bladder, colon, and elsewhere.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["genetics","health"],
+    favorite: false
+  },
+  {
+    id: "q389",
+    quote: "Within 10-15 years after quitting, the risk of heart disease is the same for a former smoker as for someone who has never smoked, and the risk of lung cancer has been cut in half.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["health"],
+    favorite: false
+  },
+  {
+    id: "q390",
+    quote: "Organic compound benzene can be activated by the body into carcinogenic compounds and can increase the risk of leukemia.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["health"],
+    favorite: false
+  },
+  {
+    id: "q391",
+    quote: "A diet high in fruit and vegetables, low in red meat, is associated with a reduced risk of cancer.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["health"],
+    favorite: false
+  },
+  {
+    id: "q392",
+    quote: "Leukemia and Lymphoma Society.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["health"],
+    favorite: false
+  },
+  {
+    id: "q393",
+    quote: "Latest developments in cancer prevention:\nwww.cancer.gov/cancertopics/prevention-genetics-causes",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["health","genetics"],
+    favorite: false
+  },
+  {
+    id: "q394",
+    quote: "If chemotherapy fails, the recommended treatment for leukemia is a stem cell transplant, despite the high risk of complications and even death.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["health"],
+    favorite: false
+  },
+  {
+    id: "q395",
+    quote: "In genomic medicine RNA is converted into DNA. DNA is then inserted into the genome of the infected cell, where it proceeds to make copies of itself. The predominant human cell type that is infected, called a T cell, is a major part of the immune system.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["genetics","health"],
+    favorite: false
+  },
+  {
+    id: "q396",
+    quote: "External stimulation during early childhood is essential for normal brain development, producing a profound effect on which connections get made or broken. Even in adulthood, the experience of learning new information results in changes in neural connections.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["learning","parenting"],
+    favorite: false
+  },
+  {
+    id: "q397",
+    quote: "Adverse drug reactions are the fifth leading cause of death in the United States.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["health"],
+    favorite: false
+  },
+  {
+    id: "q398",
+    quote: "As for the future, your task is not to foresee, but to enable it.",
+    origin: "Francis S. Collins, The Language of Life",
+    date: "2026",
+    tags: ["mindset","life"],
+    favorite: false
+  },
 ];

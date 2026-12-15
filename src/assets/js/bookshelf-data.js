@@ -55,6 +55,7 @@ const bookshelf = {
     { shelf: "money", title: "The Dao of Capital", author: "Mark Spitznagel", origin: "Mark Spitznagel, The Dao of Capital" },
     { shelf: "mind", title: "21 Lessons for the 21st Century", author: "Yuval Noah Harari", origin: "Yuval Noah Harari, 21 Lessons for the 21st Century" },
     { shelf: "money", title: "Your Money or Your Life", author: "Vicki Robin", origin: "Vicki Robin, Your Money or Your Life" },
-    { shelf: "money", title: "The Bitcoin Standard", author: "Saifedean Ammous", origin: "Saifedean Ammous, The Bitcoin Standard" }
+    { shelf: "money", title: "The Bitcoin Standard", author: "Saifedean Ammous", origin: "Saifedean Ammous, The Bitcoin Standard" },
+    { shelf: "mind", title: "The Language of Life", author: "Francis S. Collins", origin: "Francis S. Collins, The Language of Life", status: "reading" }
   ]
 };
